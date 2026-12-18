@@ -1,0 +1,756 @@
+*,
+*::after,
+::before {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--default-font-family, ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");
+    font-family: EXO, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+    ;
+}
+
+.container {
+    width: 90%;
+    padding-inline: 20px;
+}
+
+img {
+    width: 100%;
+}
+
+/* ======================= */
+/* ======================= */
+
+.navbar {
+    background-color: #fefefe;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border: 2px black solid;
+    border-radius: 15px;
+    position: fixed;
+    top: 15px;
+    left: 80px;
+    right: 80px;
+    z-index: 999;
+
+}
+
+.nav-title {
+    font-size: 32px;
+    font-weight: 700;
+    width: 20%;
+    color: black;
+
+
+}
+
+.nav-title span {
+    color: oklch(70.5% .213 47.604);
+}
+
+.nav-links {
+    width: 42%;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    font-weight: 600;
+    font-size: 16px;
+
+}
+
+.nav-links img {
+    width: 3%;
+    position: relative;
+
+}
+
+.nav-btm button {
+    background-color: #ffd15b;
+    padding: 10px;
+    border: black 2px solid;
+    border-radius: 20px;
+    font-weight: 700;
+}
+
+li a {
+    font-family: "Trebuchet MS", sans-serif;
+    transition: color 0.25s;
+}
+
+li a:hover {
+    color: oklch(70.5% .213 47.604);
+}
+
+/* ====================== */
+
+
+.title-section {
+    background-color: oklch(94.5% .129 101.54);
+    padding: 10px;
+    display: flex;
+    border-bottom: solid black 4px;
+}
+
+.section-topic {
+    width: 50%;
+    padding: 80px;
+    position: relative;
+
+}
+
+.trendy {
+    width: 30%;
+    background-color: black;
+    border: black solid 1px;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-weight: 900;
+    transform: rotate(3deg);
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+.section-topic h1 {
+    font-size: 72px;
+    padding: 10px;
+    font-family: Impact, sans-serif;
+}
+
+.hblack {
+    text-shadow: 3px 3px rgba(0, 0, 0, 0.9);
+}
+
+.hred {
+    color: rgb(255, 26, 26);
+    text-shadow: 3px 3px rgba(0, 0, 0, 0.9);
+}
+
+.hblue {
+    color: rgb(33, 84, 251);
+    text-shadow: 3px 3px rgba(0, 0, 0, 0.9);
+}
+
+.paragraph {
+    background-color: #fefefe;
+    color: black;
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 24px;
+    padding: 20px;
+    border: 2px black solid;
+    position: relative;
+    box-shadow: 3px 3px black;
+
+}
+
+.buttons {
+    font-size: 16px;
+    padding: 30px;
+    font-family: Impact, sans-serif;
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.btm1 {
+    background-color: black;
+    color: #fefefe;
+    padding: 15px;
+    font-size: 18px;
+    text-align: center;
+    border: black 4px solid;
+    font-family: Impact, sans-serif;
+    z-index: 1;
+    box-shadow: 6px 6px black;
+}
+
+.btm2 {
+    background-color: #fefefe;
+    color: black;
+    padding: 15px;
+    font-size: 18px;
+    text-align: center;
+    border: black 4px solid;
+    font-family: Impact, sans-serif;
+    z-index: 1;
+    box-shadow: 6px 6px black;
+}
+
+.section-photo {
+
+    width: 40%;
+    height: 20%;
+    border: 3px black solid;
+    padding: 20px;
+    position: relative;
+    top: 100px;
+}
+
+.img-title {
+    padding: 15px;
+}
+
+/* ================== */
+/* ================== */
+
+.articles-section {
+    /* background-color: aliceblue; */
+    display: flex;
+    border-bottom: black solid 4px;
+    padding-bottom: 10px;
+}
+
+.latest-article {
+    /* background-color: blanchedalmond; */
+    width: 70%;
+    padding-top: 50px;
+    padding-left: 30px;
+}
+
+.latest-article h1 {
+    font-size: 46px;
+    text-align: center;
+    font-family: "Trebuchet MS", sans-serif;
+    font-weight: 900;
+
+}
+
+.container {
+    /* background-color: coral; */
+    margin-inline: auto;
+
+}
+
+.inner {
+    /* background-color: cyan; */
+    display: flex;
+    border: 3px solid black;
+    margin-bottom: 15px;
+    box-shadow: 3px 3px black;
+    transition: transform 0.25s;
+}
+
+.inner:hover {
+    transform: scale(1.03);
+}
+
+.article-img img {
+    border: 2px solid black;
+}
+
+.article-img {
+    /* background-color: darkslateblue; */
+    width: 100%;
+    padding: 20px;
+
+}
+
+.article-caption {
+    /* background-color: darkgray; */
+}
+
+.article-caption .tech {
+    background-color: oklch(85.746% 0.17517 88.493);
+    color: black;
+    width: 50px;
+    font-size: 18px;
+    font-family: Impact, sans-serif;
+    font-weight: 700;
+    text-align: center;
+    padding: 5px;
+    margin-top: 2px;
+    margin-left: 3px;
+    border: 2px black solid;
+}
+
+.article-caption .head-article {
+    font-size: 22px;
+    font-weight: 700;
+    font-family: "Trebuchet MS", sans-serif;
+    padding: 8px;
+    margin: 3px 0px 2px 0px;
+    transition: color 0.25s;
+}
+
+.article-caption .lorem-article {
+    font-size: 18px;
+    font-weight: 500;
+    font-family: "Trebuchet MS", sans-serif;
+    margin-bottom: 8px;
+
+}
+
+
+.article-dt {
+    /* background-color: darkgoldenrod; */
+    display: flex;
+
+}
+
+.article-dt li {
+    display: flex;
+    justify-content: center;
+}
+
+.article-dt li p {
+    font-weight: 700;
+    font-family: "Trebuchet MS", sans-serif;
+}
+
+
+li img {
+    width: 10%;
+
+}
+
+.inner:hover .head-article {
+    color: oklch(85.746% 0.17517 88.493);
+}
+
+.article-caption .design {
+    background-color: oklch(76.432% 0.18689 152.551);
+    color: black;
+    width: 65px;
+    font-size: 18px;
+    font-family: Impact, sans-serif;
+    font-weight: 700;
+    text-align: center;
+    padding: 5px;
+    margin-top: 2px;
+    margin-left: 3px;
+    border: 2px black solid;
+}
+
+.article-caption .head-article2 {
+    font-size: 22px;
+    font-weight: 700;
+    font-family: "Trebuchet MS", sans-serif;
+    padding: 8px;
+    margin: 3px 0px 2px 0px;
+    transition: color 0.25s;
+
+}
+
+.inner:hover .head-article2 {
+    color: oklch(76.432% 0.18689 152.551);
+}
+
+.article-caption .culture {
+    background-color: #fda5d6;
+    color: black;
+    width: 75px;
+    font-size: 18px;
+    font-family: Impact, sans-serif;
+    font-weight: 700;
+    text-align: center;
+    padding: 5px;
+    margin-top: 2px;
+    margin-left: 3px;
+    border: 2px black solid;
+}
+
+.article-caption .head-article3 {
+    font-size: 22px;
+    font-weight: 700;
+    font-family: "Trebuchet MS", sans-serif;
+    padding: 8px;
+    margin: 3px 0px 2px 0px;
+    transition: color 0.25s;
+
+}
+
+.inner:hover .head-article3 {
+    color: #fda5d6;
+}
+
+.details {
+    /* background-color: aquamarine; */
+
+}
+
+.trending-now {
+    border: black solid 2px;
+    padding: 10px 50px 50px 10px;
+    margin-top: 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: left;
+    transition: all 0.3s;
+
+}
+
+.trending-now:hover {
+    box-shadow: 8px 4px;
+    transform: scale(1.02);
+}
+
+.trending-now h1 {
+    text-align: left;
+    font-weight: 700;
+}
+
+.c1 p {
+    font-size: 30px;
+    font-weight: 700;
+
+}
+
+.c1 span {
+    font-size: 20px;
+    color: black;
+}
+
+.c1 .p2 {
+    font-size: 14px;
+    color: black;
+    font-weight: 200;
+}
+
+.spanred {
+    transition: color 0.25s;
+}
+
+.spanred:hover {
+    color: red;
+}
+
+.spanblue {
+    transition: color 0.25s;
+}
+
+.spanblue:hover {
+    color: blue;
+}
+
+.spanviolet {
+    transition: color 0.25s;
+}
+
+.spanviolet:hover {
+    color: rgb(189, 20, 189);
+}
+
+.categories {
+    border: black solid 2px;
+    padding: 10px 50px 50px 10px;
+    margin-top: 45px;
+    transition: all 0.3s;
+}
+
+.categories:hover {
+    box-shadow: 8px 4px;
+    transform: scale(1.02);
+}
+
+.categories ul {
+    display: flex;
+    flex-direction: column;
+
+    align-items: left;
+    align-content: space-between;
+
+}
+
+.categories li {
+    border: black solid 2px;
+    padding: 10px;
+    margin-top: 2px;
+    margin-bottom: 2px;
+    font-size: 18px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+ul .tech {
+    background-color: #fda5d56a;
+    transition: all 0.3s;
+}
+
+ul .tech:hover {
+    background-color: #fda5d6;
+    transform: scale(1.02);
+    box-shadow: 6px 3px;
+}
+
+ul .design {
+    background-color: #ffd15b5a;
+    transition: all 0.3s;
+}
+
+ul .design:hover {
+    background-color: #ffd15b;
+    transform: scale(1.02);
+    box-shadow: 6px 3px;
+}
+
+ul .culture {
+    background-color: rgba(10, 178, 122, 0.386);
+    transition: all 0.3s;
+}
+
+ul .culture:hover {
+    background-color: rgb(10, 178, 122);
+    transform: scale(1.02);
+    box-shadow: 6px 3px;
+}
+
+ul .opinion {
+    background-color: rgba(90, 90, 248, 0.444);
+    transition: all 0.3s;
+}
+
+ul .opinion:hover {
+    background-color: rgb(90, 90, 248);
+    transform: scale(1.02);
+    box-shadow: 6px 3px;
+}
+
+ul .tutorials {
+    background-color: rgba(211, 211, 178, 0.548);
+    transition: all 0.3s;
+}
+
+ul .tutorials:hover {
+    background-color: rgb(211, 211, 178);
+    transform: scale(1.02);
+    box-shadow: 6px 3px;
+}
+
+.authors-section {
+    background-color: #fad11a;
+}
+
+.head-authors {
+    text-align: center;
+    padding-top: 20px;
+}
+
+.head-authors h1 {
+    font-family: "Aoboshi One", serif;
+    font-size: 50px;
+}
+
+.head-authors p {
+    font-family: "Aoboshi One", serif;
+    font-size: 24px;
+    color: oklch(43.9% 0 0);
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.authors {
+    background-color: aquamarine;
+    width: 30%;
+    margin-inline: auto;
+    border: 3px black solid;
+    box-shadow: 3px 3px;
+}
+
+.inner-author {
+    background-color: brown;
+    padding: 20px;
+}
+
+.alex {
+    background-color: #e2d38d;
+}
+
+.arnold {
+    background-color: #e8b1cf;
+}
+
+.mike {
+    background-color: aliceblue;
+}
+
+.author-img {
+    background-color: cadetblue;
+    width: 35%;
+    margin-inline: auto;
+}
+
+.author-img img {
+    border: black solid 3px;
+    display: block;
+
+}
+
+.inner-author ul {
+
+    display: flex;
+    justify-content: space-between;
+
+
+
+}
+
+.inner-author ul img {
+    width: 50%;
+    padding: 8px;
+}
+
+ul button {
+    margin-top: 10px;
+    margin-inline: auto;
+}
+
+.inner-author h1 {
+    text-align: center;
+    font-size: 24px;
+    font-family: "Aoboshi One", serif;
+}
+
+.inner-author .job-author {
+    text-align: center;
+    font-family: "Aoboshi One", serif;
+    font-weight: 100;
+    color: oklch(43.9% 0 0);
+}
+
+.inner-author .disc-author {
+    text-align: center;
+    font-weight: 100;
+    font-family: "Asta Sans", sans-serif;
+}
+
+.twitter {
+    background-color: black;
+    border: black 1px solid;
+    margin-inline: 10px;
+    cursor: pointer;
+
+}
+
+.linkedin {
+    background-color: black;
+    border: black 1px solid;
+    margin-inline: 10px;
+    cursor: pointer;
+}
+
+.insta {
+    background-color: black;
+    border: black 1px solid;
+    margin-inline: 10px;
+    cursor: pointer;
+}
+
+.footer {
+    background-color: black;
+    margin-inline: auto;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    font-family: "Aoboshi One", serif;
+    
+}
+
+.ux-review {
+    width: 30%;
+    margin-top: 20px;
+    padding: 40px;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+.footer-img {
+    width: 15%;
+    padding-right: 15px;
+
+}
+
+.footer-img img {
+    background-color: white;
+    padding: 5px;
+    margin-top: 7px;
+}
+
+.ux-review span {
+    font-size: 34px;
+    font-weight: 700;
+    padding-bottom: 20px;
+
+}
+
+.ux-review p {
+    padding-left: 10px;
+    font-size: 18px;
+}
+
+.categories-footer {
+    padding: 30px;
+    margin-top: 30px;
+    position: relative;
+}
+
+.categories-footer span {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.sewsletter {
+    padding: 30px;
+    margin-top: 30px;
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+}
+
+.sewsletter span {
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.categories-footer ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.categories-footer ul li {
+    padding: 10px;
+    font-size: 18px;
+}
+
+.sewsletter input {
+    padding: 10px;
+    margin-top: 10px;
+     font-family: "Aoboshi One", serif;
+     background-color: black;
+     color: white;
+     border: white solid 2px;
+}
+
+.sewsletter button {
+    padding: 10px;
+    margin-top: 10px;
+    background-color:  #fad11a;
+    border: none;
+    font-size: 18px;
+     font-family: "Aoboshi One", serif;
+     transition: all 0.3s;
+}
+.sewsletter button:hover{
+    transform: scale(1.02);
+        background-color: #ffb700;
+}

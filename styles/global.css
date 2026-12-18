@@ -1,0 +1,31 @@
+*,
+*::after,
+a::before {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--default-font-family, ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");
+    font-family: EXO, sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+    ;
+}
+
+.container {
+    width: 90%;
+    padding-inline: 20px;
+}
+
+img {
+    width: 100%;
+}
